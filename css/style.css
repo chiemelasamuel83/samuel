@@ -1,0 +1,297 @@
+/*
+header begins
+*/
+.logo{
+    height: 60px!important;
+    width: 100%!important;
+}
+.mayor{
+    border: 1px solid white!important;
+    padding: 1px 10px;
+    background-color: white;
+    border-radius: 20px;
+}
+.mayor input{
+    outline-color: white!important;
+    width: 100%;
+    border: 1px solid white;
+}
+#hero{
+    margin-top: 80px;
+}
+#hero img{
+    height: 500px;
+}
+span{
+    width: 100%;
+    height: auto;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bolder;
+    color: #008000;
+    float: left;
+}
+.about ul{
+    padding-left: 0;
+}
+.about ul li{
+    list-style: none;
+    padding: 3px 0;
+}
+.about a{
+    border: 1px solid #008000;
+    color: #008000;
+
+}
+.about a:hover{
+    border: 1px solid #008000;
+    color: white;
+    background-color: #008000;
+
+}
+.design{
+    transform: rotate(180deg);
+}
+/*
+about-us section ends
+======================
+services begins
+*/
+.umera .amy img{
+    width: 40px;
+    height: 40px;
+    margin-top: 20px;
+    border-radius: 100px;
+}
+.umera .amy h4{
+    margin-top: 20px;
+}
+.umera .amy h4 a{
+    color: green;
+    text-decoration: none;
+}
+.umera .amy{
+    padding: 20px;
+    background-color: white;
+    border-radius: 7px;
+    box-shadow: 0 3px 3px 2px gainsboro ;
+}
+.umera .amy:hover{
+    background-color: green;
+    color: white;
+    cursor: alias;
+}
+.umera .amy:hover a{
+    color: white;
+}
+/*
+service ends
+=============================
+products begins
+*/
+.loveth .uzoamaka{
+    width: 100%;
+    background-color: whitesmoke;
+}
+.loveth .uzoamaka img{
+    height: 200px;
+   clip-path: polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%);
+}
+.loveth .uzoamaka h5{
+    color: green;
+}
+.loveth .uzoamaka:hover{
+    background-color: green;
+    color: white;
+    cursor: alias
+}
+.loveth .uzoamaka:hover h5{
+    color: white;
+}
+.loveth .uzoamaka:hover a{
+     color: white;
+    border: 1px solid white;
+    background-color: green;
+}
+/*
+product ends
+=====================================
+portfolio begins
+*/
+.udoka .goods{
+    padding: 0;
+}
+.udoka .goods .sam{
+    width: 100%;
+    height: 200px;
+    background-image: url(../image/jiggy1\ \(1\).jpeg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    float: left;
+}
+.udoka .goods .sam:hover{
+    width: 100%;
+    height: 200px;
+    background-image: url(../image/jiggy1\ \(1\).jpeg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    float: left;
+    animation: emma 1s linear forwards;
+}
+.udoka .goods .sam .cont{
+    width: 100%;
+    height: 60px;
+    background-color: green;
+    margin-top: 140px;
+    float: left;
+    opacity: 0.85;
+    display: none;
+}
+.cont p{
+    width: 60%;
+    float: left;
+    padding-left: 10px;
+    margin-top: 12px;
+    color: white;
+    font-weight: 600;
+}
+.cont a{
+    padding: 3px 7px;
+    border: 1px solid white;
+    line-height: 3.5em;
+    text-decoration: none;
+    color: white;
+    border-radius: 5px;
+}
+.udoka .goods .sam:hover .cont{
+    display: block;
+}
+@keyframes emma {
+    from{background-size: 600px;}
+    to{background-size: 800px;}
+}
+/*
+portfolio ends here
+============================
+contact us begins
+*/
+.maps .ella{
+padding: 20px;
+border-top: 3px solid green;
+border-bottom: 3px solid green;
+box-shadow: 0 3px 3px 2px gainsboro;
+}
+.mapping{
+    height: 300px;
+}
+.maps .ella h4{
+    color: green;
+}
+.message .myform{
+    border-top: 3px solid green;
+    border-bottom: 3px solid green;
+    padding: 20px;
+    box-shadow: 0 3px 3px 2px gainsboro;
+}
+/*
+contact ends
+====================
+footer begins
+*/
+.emeka{
+    background-color: white;
+    padding: 2px 0;
+    width: 100%;
+    border-radius: 25px;
+    padding-left: 20px;
+
+}
+.emeka button{
+    background-color: green;
+    padding: 10px 30px;
+    color: white;
+    border-radius: 25px;
+}
+.emeka button:hover{
+    background-color: rgb(12, 70, 12);
+    padding: 10px 30px;
+    color: white;
+    border-radius: 25px;
+}
+.emeka input{
+    width: 100%;
+    height: 40px;
+    outline: none;
+    border: 1px solid white;
+}
+.myfoot ul{
+    padding-left: 0;
+}
+.myfoot ul li{
+    list-style: none;
+    padding: 3px 0;
+}
+.myfoot ul li a{
+    text-decoration: none;
+    color: inherit;
+}
+.myfoot ul li a:hover{
+    text-decoration: underline;
+    color: green;
+}
+.myfoot h6{
+    color: green;
+}
+.myfoot ul li i{
+    font-size: 12px;
+    color: green;
+}
+.social a i{
+    font-size: 20px;
+}
+.bread{
+    padding-top: 30px !important;
+    padding-bottom: 10px;
+}
+.bread h4{
+    color: green;
+}
+.garri{
+    padding-top: 30px !important;
+    padding-bottom: 10px;
+}
+.garri h4{
+    color: green;
+}
+.bits{
+    padding-top: 30px !important;
+    padding-bottom: 10px;
+}
+.bits h4{
+color: green;
+}
+.yo{
+    padding-top: 30px !important;
+    padding-bottom: 10px;
+}
+.yo h4{
+    color: green;
+}
+.mybuta{
+    padding: 4px 20px !important;
+    border: 1px solid white !important;
+    border-radius: 25px;
+    box-shadow: 0 1px 1px 1px ghostwhite;
+}
+.legend{
+    border-top: 3px solid green;
+    border-bottom: 3px solid green;
+    padding: 20px;
+    box-shadow: 0 3px 3px 2px gainsboro;
+    margin-left: 50px;
+    margin-right: 50px;
+}
